@@ -1,0 +1,17 @@
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Application.deps.json
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Application.runtimeconfig.json
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Application.dll
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Application.pdb
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Domain.dll
+C:\Users\josue\source\repos\eReadApi\eRead.Application\bin\Debug\net8.0\eRead.Domain.pdb
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.csproj.AssemblyReference.cache
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.AssemblyInfoInputs.cache
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.AssemblyInfo.cs
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.csproj.CoreCompileInputs.cache
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Ap.86658DE7.Up2Date
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.dll
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\refint\eRead.Application.dll
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.pdb
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\eRead.Application.genruntimeconfig.cache
+C:\Users\josue\source\repos\eReadApi\eRead.Application\obj\Debug\net8.0\ref\eRead.Application.dll
